@@ -19,7 +19,7 @@ This is a Telegram bot that provides the current price of the TAC cryptocurrency
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/your-username/tac-price-bot.git
+   git clone https://github.com/AlestackOverglow/tac-price-bot.git
    cd tac-price-bot
    ```
 
@@ -103,5 +103,6 @@ To run the bot automatically on system startup:
    ```bash
    journalctl -u tac-price-bot.service -b
    ```
+
 
 
